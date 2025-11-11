@@ -1,0 +1,6 @@
+tensorflow
+keras
+kagglehub
+matplotlib
+numpy
+scikit-learn
